@@ -1,0 +1,19 @@
+README.md
+  s_cc2f3ad8c71a22::t_a283d79ad83ff1 2245
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.5.8",
+  "base_commit_sha": "c36ff75589bd5adaba45f8c977405f33373244ab",
+  "prompts": {},
+  "sessions": {
+    "s_cc2f3ad8c71a22": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "fd13c673-989e-4530-ad01-caef64dcc397",
+        "model": "claude-opus-4-8"
+      },
+      "human_author": "Pierson Marks <pierson@jellypod.ai>"
+    }
+  }
+}
